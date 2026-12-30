@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#589de7"/><stop offset=".65" stop-color="#ffe9bc"/></linearGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#88e5d7"/><stop offset="1" stop-color="#00639b"/></linearGradient>
+<filter id="grain"><feTurbulence baseFrequency=".55" numOctaves="3" stitchTiles="stitch"/></filter>
+<path id="fir" d="M0 0l-6 25 3-2-8 18 5-3-10 22h32L6 38l5 3-8-18 3 2Z"/>
+<g id="trees"><use href="#fir"/><use href="#fir" x="16" y="14"/><use href="#fir" x="35" y="-20"/><use href="#fir" x="48" y="7"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h600v440H0z"/>
+<circle fill="#fff4c8" cx="411" cy="108" r="52"/>
+<path fill="#7498bf" d="M0 192l104-78 63 77 205 22 123-99 105 77v130H0"/>
+<path fill="#345887" d="M0 266L131 161l25 9 93-107 48 63 15-4 62 79 34 7 72 78H0"/>
+<path fill="#799dc5" d="M249 63l-21 95 14-8-52 110H47l84-99 25 9z"/>
+<path fill="#fff9e8" d="M156 170l93-107 48 63 15-4 62 79-73-53 12 28-42-49-8 10-14-39-34 76 2-32-47 53 15-32z"/>
+<path fill="#266078" d="M0 168l120 45 65 39 132 23 121-54 162-60v145H0"/>
+<path fill="#113d52" d="M0 202l137 58 145 31 157-34 161-46v112H0"/>
+<path fill="url(#lake)" d="M0 292h600v148H0z"/>
+<path fill="#e1fff4" opacity=".66" d="M0 301h346L0 312zm183 24h230l-178 4zm44 35h105l-120 4zm130-15h243v9z"/>
+<g fill="#092c41"><path d="M0 242l87 83 99 35-186 38zm600-2L484 360l-141 80h257z"/><use href="#trees" transform="translate(0 137) scale(3)"/><use href="#trees" transform="translate(85 253) scale(1.4)"/><use href="#trees" transform="translate(479 239) scale(2)"/></g>
+<path filter="url(#grain)" opacity=".16" d="M0 0h600v440H0z"/>
+</svg>
